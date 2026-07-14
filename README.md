@@ -30,7 +30,4 @@ Busco a melhoria contínua através da prática constante e de estudos direciona
 
 ## ✉️ Contato
 Se você quiser trocar ideias sobre análise de dados, automação de fluxos ou engenharia de software, sinta-se à vontade para entrar em contato!
-**LinkedIn:** [John Carlos Schneider Pandolfo](https://www.linkedin.com/in/john-carlos-schneider-pandolfo-0823492b/)
-
-*   **LinkedIn:** [Seu Link do LinkedIn](https://linkedin.com/in/seu-usuario)
-*   **E-mail:** [seu.email@exemplo.com]
+*   **LinkedIn:** [John Carlos Schneider Pandolfo](https://www.linkedin.com/in/john-carlos-schneider-pandolfo-0823492b/)
