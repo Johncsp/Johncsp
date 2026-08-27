@@ -10,22 +10,12 @@ Meu principal objetivo com este portfólio é documentar e consolidar minha espe
 ---
 
 ## 🛠️ Tecnologias & Ferramentas
-Embora eu possua experiência de mercado em desenvolvimento de sistemas e engenharia de dados tradicional (com tecnologias como Delphi, Apache NiFi, SQL, Oracle Database e PostgreSQL), meus projetos neste perfil têm como foco o ecossistema moderno de dados com Python:
+Meus projetos neste perfil têm como foco o ecossistema moderno de dados com Python:
 
 *   **Linguagem:** Python 🐍
 *   **Manipulação & Análise de Dados:** Pandas, NumPy
 *   **Visualização de Dados:** Matplotlib, Seaborn
 *   **Orquestração & Automação:** Integrações de fluxos de dados, automações de relatórios e APIs
-
----
-
-## 📚 Aprendizado & Cursos Recentes
-Busco a melhoria contínua através da prática constante e de estudos direcionados. Entre as minhas principais atividades de capacitação recentes, destacam-se:
-
-*   **Análise Exploratória de Dados Aplicada:** Exercícios práticos e completos de manipulação e modelagem (como estudos detalhados de engenharia de recursos e análise de sobrevivência utilizando o clássico *Titanic dataset*).
-*   **Visualização Científica de Dados:** Desenvolvimento de gráficos avançados, estilizações personalizadas e storytelling com dados usando Seaborn e Matplotlib.
-*   **Integrações de IA & Workflows de Automação:** Estudos em orquestração de dados e integração de modelos de linguagem para otimização de rotinas.
-
 ---
 
 ## ✉️ Contato
